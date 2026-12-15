@@ -74,6 +74,26 @@ const projects = [
     github: "https://github.com/fadhlysyahputra02/sys-mng-sch",
     isMobile: true,
   },
+  {
+    title: "SesiCermat Exam (Web Portal)",
+    category: "Web Application",
+    categoryIcon: <Globe size={12} />,
+    description: "Platform ujian online (CBT) berbasis web untuk pengelolaan bank soal, penjadwalan sesi ujian, monitoring peserta secara real-time, serta rekapitulasi hasil ujian otomatis bagi guru dan admin.",
+    images: ["/exam_web1.png", "/exam_web2.png", "/exam_web3.png"],
+    tags: ["Flutter Web", "Firebase Firestore", "Firebase Auth", "CBT System"],
+    badgeStyle: "border-emerald-500/30 text-emerald-300 bg-emerald-500/10",
+    isMobile: false,
+  },
+  {
+    title: "SesiCermat Exam (Mobile App)",
+    category: "Mobile App",
+    categoryIcon: <Smartphone size={12} />,
+    description: "Aplikasi mobile ujian online berbasis Flutter dan Firebase untuk siswa dalam mengakses jadwal ujian, mengerjakan soal CBT dengan timer terintegrasi, serta melihat riwayat nilai secara real-time.",
+    images: ["/exam_mobile1.png", "/exam_mobile2.png", "/exam_mobile3.png"],
+    tags: ["Flutter", "Firebase Firestore", "Firebase Auth", "Real-time Exam"],
+    badgeStyle: "border-indigo-500/30 text-indigo-300 bg-indigo-500/10",
+    isMobile: true,
+  },
 ];
 
 const containerVariants = {
@@ -187,15 +207,57 @@ const Portfolio = () => {
                   </div>
                 ) : (
                   /* Standard Web / Infrastructure Image Box */
-                  <div className="relative aspect-video overflow-hidden">
-                    <img
-                      src={project.images[0]}
-                      alt={project.title}
-                      className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-108"
-                      loading="lazy"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent opacity-80 group-hover:opacity-50 transition-opacity duration-500" />
-                  </div>
+                  project.images.length > 1 ? (
+                    <div className="pt-14 pb-4 px-4 bg-gradient-to-b from-[#0a0d16] to-[#05060a]">
+                      <div
+                        onClick={() => setSelectedImage(project.images[0])}
+                        className="relative aspect-video rounded-xl overflow-hidden border border-white/15 cursor-pointer group/img mb-2.5"
+                      >
+                        <img
+                          src={project.images[0]}
+                          alt={`${project.title} Screenshot 1`}
+                          className="w-full h-full object-cover transition-transform duration-500 group-hover/img:scale-105"
+                          loading="lazy"
+                        />
+                        <div className="absolute inset-0 bg-teal-500/10 opacity-0 group-hover/img:opacity-100 transition-opacity flex items-center justify-center">
+                          <span className="font-mono text-[10px] bg-black/80 text-teal-300 px-2 py-1 rounded border border-teal-500/30">
+                            Zoom
+                          </span>
+                        </div>
+                      </div>
+                      <div className="grid grid-cols-3 gap-2">
+                        {project.images.map((imgSrc, imgIdx) => (
+                          <div
+                            key={imgIdx}
+                            onClick={() => setSelectedImage(imgSrc)}
+                            className="relative aspect-video rounded-lg overflow-hidden border border-white/15 cursor-pointer group/thumb hover:border-teal-400/60 transition-all"
+                          >
+                            <img
+                              src={imgSrc}
+                              alt={`${project.title} Screenshot ${imgIdx + 1}`}
+                              className="w-full h-full object-cover"
+                              loading="lazy"
+                            />
+                            <div className="absolute inset-0 bg-teal-500/10 opacity-0 group-hover/thumb:opacity-100 transition-opacity flex items-center justify-center">
+                              <span className="font-mono text-[9px] bg-black/80 text-teal-300 px-1.5 py-0.5 rounded border border-teal-500/30">
+                                Zoom
+                              </span>
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  ) : (
+                    <div className="relative aspect-video overflow-hidden">
+                      <img
+                        src={project.images[0]}
+                        alt={project.title}
+                        className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-108"
+                        loading="lazy"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent opacity-80 group-hover:opacity-50 transition-opacity duration-500" />
+                    </div>
+                  )
                 )}
               </div>
 
@@ -244,7 +306,7 @@ const Portfolio = () => {
               initial={{ scale: 0.8, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.8, opacity: 0 }}
-              className="relative max-w-md w-full max-h-[90vh] flex flex-col items-center justify-center bg-[#07090e] p-2 rounded-3xl border border-white/20 shadow-2xl"
+              className="relative max-w-3xl w-full max-h-[90vh] flex flex-col items-center justify-center bg-[#07090e] p-2 rounded-3xl border border-white/20 shadow-2xl"
               onClick={(e) => e.stopPropagation()}
             >
               <button
