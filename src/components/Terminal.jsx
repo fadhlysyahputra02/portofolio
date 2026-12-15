@@ -76,7 +76,7 @@ const Terminal = () => {
             "drwxr-xr-x    Food-POS-Mobile-App             Mobile App        Flutter, Firebase, SQLite",
             "  └─ Aplikasi kasir dual-mode: online via Firebase & offline via SQLite.",
             "",
-            "drwxr-xr-x    School-Management-System        Application       Firebase, Firestore, Auth",
+            "drwxr-xr-x    SesiCermat-School               Application       Firebase, Firestore, Auth",
             "  └─ Sistem manajemen sekolah dengan data siswa, guru, kelas, dan role-based access.",
             "======================================================================================",
             "",

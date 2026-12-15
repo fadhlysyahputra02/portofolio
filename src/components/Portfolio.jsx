@@ -53,7 +53,7 @@ const projects = [
     isMobile: false,
   },
   {
-    title: "School Management System (Web Portal)",
+    title: "SesiCermat School (Web Portal)",
     category: "Web Application",
     categoryIcon: <Globe size={12} />,
     description: "Platform manajemen sekolah berbasis web untuk pengelolaan data akademis, rekapitulasi nilai, dan dasbor portal guru serta admin. Dibangun full menggunakan Flutter Web dengan Firebase sebagai backend utama.",
@@ -64,7 +64,7 @@ const projects = [
     isMobile: false,
   },
   {
-    title: "School Management System (Mobile App)",
+    title: "SesiCermat School (Mobile App)",
     category: "Mobile App",
     categoryIcon: <Smartphone size={12} />,
     description: "Aplikasi mobile berbasis Flutter dan Firebase untuk guru, siswa, dan wali murid SMAN 1 Malang. Fitur mencakup QR ID Card digital, portal wali kelas, kelas mengajar, jadwal mata pelajaran, menu manajemen akademis, ujian semester, hingga fitur chat guru.",
