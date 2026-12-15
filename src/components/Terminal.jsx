@@ -121,7 +121,7 @@ const Terminal = () => {
             "  GitHub:    https://github.com/fadhlysyahputra02",
             "  Email:     fadhly.syahputra@gmail.com",
             "  Phone:     +62 857-0404-9215",
-            "  Unduh CV:  https://drive.google.com/file/d/1X3CBExYZ6wmss9nwSPBgUbS_NWTkPwvU/view?usp=drive_link",
+            "  Unduh CV:  https://drive.google.com/file/d/1ICo5jZ7cnFiNpyVlEpJtQGgRpG5z1Fbt/view?usp=drive_link",
           ];
           break;
 
