@@ -105,7 +105,7 @@ const Contact = () => {
       icon: <Download className="text-teal-400" size={20} />,
       label: "Curriculum Vitae",
       value: "Unduh CV",
-      link: "https://drive.google.com/file/d/1X3CBExYZ6wmss9nwSPBgUbS_NWTkPwvU/view?usp=drive_link",
+      link: "https://drive.google.com/file/d/1ICo5jZ7cnFiNpyVlEpJtQGgRpG5z1Fbt/view?usp=drive_link",
     },
     {
       icon: <MapPin className="text-teal-400" size={20} />,
