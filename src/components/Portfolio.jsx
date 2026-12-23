@@ -21,6 +21,17 @@ const GithubIcon = ({ size = 16, className = "" }) => (
 
 const projects = [
   {
+    title: "Kelvin Toys Store",
+    category: "Mobile / POS",
+    categoryIcon: <Smartphone size={12} />,
+    description: "Sistem kasir dan manajemen stok toko mainan berbasis Flutter (Android & Web) dengan backend Laravel REST API dan dukungan multi-toko dalam satu database. Memiliki role admin, sales, dan gudang, pengelolaan barang dan stok, pesanan pelanggan langganan, checklist pengambilan barang di gudang, notifikasi real-time, import Excel, hingga cetak invoice ke printer thermal Bluetooth.",
+    images: ["/kelvin_mobile_1.jpg", "/kelvin_mobile_2.jpg", "/kelvin_mobile_3.jpg"],
+    tags: ["Flutter", "Laravel", "MySQL", "REST API", "Bluetooth Printer"],
+    badgeStyle: "border-orange-500/30 text-orange-300 bg-orange-500/10",
+    github: "https://github.com/fadhlysyahputra02/KelvinToys-Frontend",
+    isMobile: true,
+  },
+  {
     title: "Aplikasi Absensi Berbasis GPS",
     category: "Mobile App",
     categoryIcon: <Smartphone size={12} />,
